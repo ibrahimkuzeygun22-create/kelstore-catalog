@@ -1,5 +1,4 @@
 [
-  {"id":"kelcukla-matematik","title":"KELUKLA MATEMATİK","version":"0.3","engine":"2018 Unity","description":"KEL MATEMATİKÇİDEN KAÇ","downloadUrl":"https://github.com/ibrahimkuzeygun22-create/kelstore-catalog/releases/download/v0.3/Kelcukla.Matematik.Baldi.MOD.Windows.64.bit.zip","exePath":"hl2.exe"},
-  {"id":"miside-demo","title":"MiSide Demo","version":"1.21","engine":"Unity","description":"Demo Anime Oyunu","downloadUrl":"https://github.com/ibrahimkuzeygun22-create/kelstore-catalog/releases/download/1.21/MiSide.zip","exePath":"hl2.exe"},
-  {"id":"rig-of-rods","title":"Rig of Rods","version":"2026.01","engine":"","description":"Çakma fizik oyunu","downloadUrl":"https://github.com/ibrahimkuzeygun22-create/kelstore-catalog/releases/download/2026.01/rigs-of-rods-windows.zip","exePath":"hl2.exe"}
+  {"id":"kelcukla-matematik","title":"KELUKLA MATEMATİK","version":"0.3","engine":"2018 Unity","description":"KEL MATEMATİKÇİDEN KAÇ","downloadUrl":"https://github.com/ibrahimkuzeygun22-create/kelstore-catalog/releases/download/v0.3/Kelcukla.Matematik.Baldi.MOD.Windows.64.bit.zip","exePath":"hl2.exe","paid":"false","price":"","kelPrefix":""},
+  {"id":"rig-of-rods","title":"Rig of Rods","version":"2026.01","engine":"","description":"Çakma fizik oyunu","downloadUrl":"https://github.com/ibrahimkuzeygun22-create/kelstore-catalog/releases/download/2026.01/rigs-of-rods-windows.zip","exePath":"hl2.exe","paid":"false","price":"","kelPrefix":""}
 ]
